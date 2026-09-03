@@ -1,0 +1,35 @@
+{
+	"widgetName": "tooltip",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Tooltip widget",
+	"options": {
+		"classes": {
+			"ui-tooltip": "ui-corner-all ui-widget-shadow"
+		},
+		"content": null,
+		"disabled": false,
+		"hide": null,
+		"items": "[title]:not([disabled])",
+		"position": {
+			"my": "left top+15",
+			"at": "left bottom",
+			"collision": "flipfit flip"
+		},
+		"show": null,
+		"tooltipClass": null
+	},
+	"events": [
+		"close",
+		"create",
+		"open"
+	],
+	"methods": [
+		"destroy",
+		"disable",
+		"enable",
+		"option",
+		"open",
+		"close",
+		"widget"
+	]
+}

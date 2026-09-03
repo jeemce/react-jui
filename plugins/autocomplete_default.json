@@ -1,0 +1,37 @@
+{
+	"widgetName": "autocomplete",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Autocomplete widget",
+	"options": {
+		"appendTo": null,
+		"autoFocus": false,
+		"delay": 300,
+		"disabled": false,
+		"minLength": 1,
+		"position": {
+			"my": "left top",
+			"at": "left bottom",
+			"collision": "none"
+		},
+		"source": []
+	},
+	"events": [
+		"change",
+		"close",
+		"create",
+		"focus",
+		"open",
+		"response",
+		"search",
+		"select"
+	],
+	"methods": [
+		"close",
+		"destroy",
+		"disable",
+		"enable",
+		"option",
+		"search",
+		"widget"
+	]
+}

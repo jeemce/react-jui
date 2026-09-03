@@ -1,0 +1,31 @@
+{
+	"widgetName": "accordion",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Accordion widget",
+	"options": {
+		"active": 0,
+		"animate": 200,
+		"collapsible": false,
+		"disabled": false,
+		"event": "click",
+		"header": "> li > :first-child, > :not(li):even",
+		"heightStyle": "auto",
+		"icons": {
+			"header": "ui-icon-triangle-1-e",
+			"activeHeader": "ui-icon-triangle-1-s"
+		}
+	},
+	"events": [
+		"activate",
+		"beforeActivate",
+		"create"
+	],
+	"methods": [
+		"destroy",
+		"disable",
+		"enable",
+		"option",
+		"refresh",
+		"widget"
+	]
+}

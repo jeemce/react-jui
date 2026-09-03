@@ -1,0 +1,50 @@
+{
+	"widgetName": "dialog",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Dialog widget",
+	"options": {
+		"appendTo": "body",
+		"autoOpen": false,
+		"buttons": [],
+		"closeOnEscape": true,
+		"closeText": "Close",
+		"dialogClass": "",
+		"disabled": false,
+		"draggable": true,
+		"height": "auto",
+		"hide": null,
+		"maxHeight": null,
+		"maxWidth": null,
+		"minHeight": 150,
+		"minWidth": 150,
+		"modal": false,
+		"position": "center",
+		"resizable": true,
+		"show": null,
+		"title": null,
+		"width": 300
+	},
+	"events": [
+		"beforeClose",
+		"close",
+		"create",
+		"drag",
+		"dragStart",
+		"dragStop",
+		"focus",
+		"open",
+		"resize",
+		"resizeStart",
+		"resizeStop"
+	],
+	"methods": [
+		"close",
+		"destroy",
+		"instance",
+		"isOpen",
+		"moveToTop",
+		"open",
+		"option",
+		"widget"
+	]
+}

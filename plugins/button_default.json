@@ -1,0 +1,23 @@
+{
+	"widgetName": "button",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Button widget",
+	"options": {
+		"disabled": false,
+		"icon": null,
+		"iconPosition": "beginning",
+		"label": null,
+		"text": true
+	},
+	"events": [
+		"create"
+	],
+	"methods": [
+		"destroy",
+		"disable",
+		"enable",
+		"option",
+		"refresh",
+		"widget"
+	]
+}

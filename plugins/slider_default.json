@@ -1,0 +1,32 @@
+{
+	"widgetName": "slider",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Slider widget",
+	"options": {
+		"animate": false,
+		"disabled": false,
+		"max": 100,
+		"min": 0,
+		"orientation": "horizontal",
+		"range": false,
+		"step": 1,
+		"value": 0,
+		"values": null
+	},
+	"events": [
+		"change",
+		"create",
+		"slide",
+		"start",
+		"stop"
+	],
+	"methods": [
+		"destroy",
+		"disable",
+		"enable",
+		"option",
+		"value",
+		"values",
+		"widget"
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"widgetName": "progressbar",
+	"version": "1.14.0",
+	"description": "Default configuration for jQuery UI Progressbar widget",
+	"options": {
+		"disabled": false,
+		"max": 100,
+		"value": 0
+	},
+	"events": [
+		"change",
+		"complete",
+		"create"
+	],
+	"methods": [
+		"destroy",
+		"disable",
+		"enable",
+		"option",
+		"value",
+		"widget"
+	]
+}
