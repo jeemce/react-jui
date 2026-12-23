@@ -18,12 +18,12 @@ describe('JuiAccordion', () => {
 	});
 
 	it('should export accordion component', async () => {
-		const { default: JuiAccordion } = await import('../../widgets/jui_accordion.tsx');
+		const { default: JuiAccordion } = await import('../../widgets/JuiAccordion.tsx');
 		expect(JuiAccordion).toBeDefined();
 	});
 
 	it('should render accordion container', async () => {
-		const { default: JuiAccordion } = await import('../../widgets/jui_accordion.tsx');
+		const { default: JuiAccordion } = await import('../../widgets/JuiAccordion.tsx');
 		const { container } = render(
 			<JuiAccordion data-testid="accordion">
 				<h3>Header</h3>

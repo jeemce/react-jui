@@ -27,12 +27,12 @@ describe('JuiWidget', () => {
 	});
 
 	it('should export widget component', async () => {
-		const { default: JuiWidget } = await import('../../widgets/widget.tsx');
+		const { default: JuiWidget } = await import('../../widgets/JuiWidget.tsx');
 		expect(JuiWidget).toBeDefined();
 	});
 
 	it('should render container element', async () => {
-		const { default: JuiWidget } = await import('../../widgets/widget.tsx');
+		const { default: JuiWidget } = await import('../../widgets/JuiWidget.tsx');
 		const { container } = render(
 			<JuiWidget widgetName="accordion" data-testid="widget">
 				<div>Content</div>
